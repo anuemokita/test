@@ -1,1 +1,0 @@
-Write access test from Vibe, 2026-11-29, after installing the Mistral GitHub App. This file gets deleted again immediately.
